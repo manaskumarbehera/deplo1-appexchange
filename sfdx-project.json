@@ -6,7 +6,7 @@
     }
   ],
   "name": "deplo1-appexchange",
-  "namespace": "",
+  "namespace": "deplo1",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "66.0"
 }
