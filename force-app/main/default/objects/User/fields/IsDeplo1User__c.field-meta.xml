@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>IsDeplo1User__c</fullName>
-    <label>Deplo1 User</label>
-    <type>Checkbox</type>
     <defaultValue>false</defaultValue>
     <description>Marks a Salesforce user as a licensed Deplo1 user. Ships in the Deplo1 AppExchange managed package; the seat/license is managed via the AppExchange License Management App (LMA).</description>
     <inlineHelpText>Check to designate this user as a licensed Deplo1 user.</inlineHelpText>
+    <label>Deplo1 User</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
 </CustomField>
